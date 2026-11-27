@@ -1,2 +1,0 @@
-# Termo-
-Termo Telecom
